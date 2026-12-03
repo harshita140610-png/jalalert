@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" fill="none">
+  <defs>
+    <linearGradient id="jaGradHDark" x1="8" y1="6" x2="44" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#35C6D9" />
+      <stop offset="55%" stop-color="#2878F0" />
+      <stop offset="100%" stop-color="#123B69" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="48" height="48" rx="13" fill="#123B69" stroke="#35C6D9" stroke-opacity="0.35" stroke-width="1" />
+  <path d="M26 11C26 11 13.5 23.6 13.5 32.5C13.5 39.5 19.1 45 26 45C32.9 45 38.5 39.5 38.5 32.5C38.5 23.6 26 11 26 11Z" fill="url(#jaGradHDark)" />
+  <circle cx="26" cy="31.8" r="7.6" fill="#0B1730" fill-opacity="0.35" />
+  <path d="M22.4 42.4C22.9 37.8 24.7 35.3 27 33.1C29.2 31 30.2 28.8 29 25.4" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" />
+  <path d="M28.6 42.4C29 38.9 30 36.8 31.8 34.8" stroke="#35C6D9" stroke-width="1.7" stroke-linecap="round" />
+  <circle cx="26" cy="24.2" r="2.5" fill="#FFFFFF" />
+  <circle cx="26" cy="24.2" r="1" fill="#2878F0" />
+  <text x="62" y="31" fill="#FFFFFF" font-family="Space Grotesk, Plus Jakarta Sans, sans-serif" font-weight="700" font-size="22" letter-spacing="-0.4">Jal<tspan fill="#35C6D9">Alert</tspan></text>
+  <text x="63" y="45" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="9.5" letter-spacing="2.2">JABALPUR CIVIC TECH</text>
+</svg>

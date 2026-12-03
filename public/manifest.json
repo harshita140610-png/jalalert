@@ -1,0 +1,16 @@
+{
+  "name": "JalAlert – Jabalpur",
+  "short_name": "JalAlert",
+  "description": "Stay Safe. Stay Informed. Stay Connected. Community-powered waterlogging reporting and civic assistance for Jabalpur.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1730",
+  "theme_color": "#0B1730",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

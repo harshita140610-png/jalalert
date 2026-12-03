@@ -1,0 +1,46 @@
+-- ============================================================================
+-- JALALERT – JABALPUR | SECURE ADMIN, MUNICIPAL STAFF & RESPONDER PROVISIONING
+-- ============================================================================
+-- IMPORTANT SECURITY RULE:
+-- There is NO public admin sign-up in the application, and NO credentials are
+-- hardcoded in source files.
+--
+-- How to provision an Administrator, Municipal Staff, or Responder account:
+-- Step 1: Create the user inside Supabase Dashboard -> Authentication -> Users
+--         (or let the person register normally via /register).
+-- Step 2: Run one of the SQL statements below in Supabase SQL Editor,
+--         substituting the verified user's email address.
+-- ============================================================================
+
+-- A) Promote an existing Supabase Auth user to Administrator:
+-- UPDATE public.profiles
+-- SET role = 'admin', updated_at = now()
+-- WHERE email = 'authorized.admin@example.org';
+
+-- B) Promote an existing user to Municipal Staff:
+-- UPDATE public.profiles
+-- SET role = 'municipal_staff', updated_at = now()
+-- WHERE email = 'staff.member@example.org';
+
+-- C) Provision an approved Responder account:
+-- DO $$
+-- DECLARE
+--   v_user_id UUID;
+--   v_name TEXT;
+-- BEGIN
+--   SELECT id, COALESCE(NULLIF(full_name, ''), email)
+--   INTO v_user_id, v_name
+--   FROM public.profiles
+--   WHERE email = 'responder.unit@example.org';
+--
+--   IF v_user_id IS NULL THEN
+--     RAISE EXCEPTION 'User not found in profiles.';
+--   END IF;
+--
+--   UPDATE public.profiles SET role = 'responder', updated_at = now() WHERE id = v_user_id;
+--
+--   INSERT INTO public.responders (user_id, full_name, department, unit_code, is_approved, is_available)
+--   VALUES (v_user_id, v_name, 'Urban Drainage & Flood Response', 'JBP-RESP-01', true, true)
+--   ON CONFLICT (user_id) DO UPDATE
+--   SET is_approved = true, updated_at = now();
+-- END $$;

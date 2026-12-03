@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="jaGradIcon" x1="12" y1="6" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#35C6D9" />
+      <stop offset="52%" stop-color="#2878F0" />
+      <stop offset="100%" stop-color="#123B69" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0B1730" />
+  <!-- Droplet + Location Pin outer silhouette -->
+  <path
+    d="M32 9C32 9 15 26.2 15 38.2C15 47.6 22.6 55 32 55C41.4 55 49 47.6 49 38.2C49 26.2 32 9 32 9Z"
+    fill="url(#jaGradIcon)"
+  />
+  <!-- Inner circular pin ring -->
+  <circle cx="32" cy="37" r="10.5" fill="#0B1730" fill-opacity="0.32" />
+  <!-- Stylized ascending road / navigation route inside droplet -->
+  <path
+    d="M27.2 51.5C27.8 45.2 30.2 41.8 33.4 38.8C36.4 36 37.8 33 36.2 28.5"
+    stroke="#FFFFFF"
+    stroke-width="2.75"
+    stroke-linecap="round"
+  />
+  <path
+    d="M35.6 51.5C36.1 46.8 37.5 43.8 39.8 41.2"
+    stroke="#35C6D9"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+  <!-- Navigation locator node -->
+  <circle cx="32" cy="27" r="3.4" fill="#FFFFFF" />
+  <circle cx="32" cy="27" r="1.4" fill="#2878F0" />
+</svg>
